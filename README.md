@@ -16,9 +16,14 @@ It enables testers to view gRPC requests as human-readable JSON, modify them on 
 ## **Installation**
 
 1. **Build the JAR**: Clone the repository and build the extension using Maven:  
+
+       Requires:    
+   Java JDK 17** or newer
+   Apache Maven 3.9.11** or newer
+   
    mvn clean package
 
-2. **Load in Burp**: In Burp Suite, go to the **Extensions** tab, click **Add**, and select the generated JAR file from the target/ directory.
+3. **Load in Burp**: In Burp Suite, go to the **Extensions** tab, click **Add**, and select the generated JAR file from the target/ directory.
 
 ## **Usage Guide**
 
