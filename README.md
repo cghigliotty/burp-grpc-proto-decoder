@@ -19,6 +19,7 @@ It enables testers to view gRPC requests as human-readable JSON, modify them on 
 
        Requires:    
    Java JDK 17** or newer
+
    Apache Maven 3.9.11** or newer
    
    mvn clean package
